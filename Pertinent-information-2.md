@@ -11,7 +11,16 @@ Before finalizing the aim of the project it is important to gather the pertinent
 |    |-sonic sensor, rigid links          |-tem                                                        |stkn=MXZ6NWsyNjJczJmbg==                       |
 |4   |Arduino uno,LCD,breadboard,heart rat|Arduino uno processes the heart rate signal and controls the|https://www.instagram.com/reel/Ddx_L2EoVql/?   |
 |    |-e sensor,resistors                 |display                                                     |stkn=MWxMzdmZ2hjNnR6dg==                       |
-
+|5   |ESP32,LED,ultrasonic sensor,buzzer  |ESP32 works as main control, buzzer gives audible warning   |https://www.instagram.com/p/DdbwLT3pT3i/?      |
+|    |water sensor                        |LED gives status indication                                 |stkn=NXRxM2I6eGGR4aGd6                         |
+|6   |Arduino,DC motor,jumper wires       |Arduino controls the pumping system, DC motor provides elec |https://www.instagram.com/reel/DdO4zLXtSVt/?   |
+|    | pumps                              |-trical power , wire connect the electronic components      |stkn=azc2MWIxMHN5MWh0                          |
+|7   |ESP32,LCD,breadboard,jumper wire, s |jumper wire connections, servo motor head/arm movement,LCD  |https://youtube.com/shorts/ZnNfkZTT0Ts?        |
+|    |-ervo motors                        |displays the emotion                                        |si=V5BJ3fG60pm841nZ                            |
+|8   |Servo motor,ESP32, jumper wires     |Servo motor helps in optional movement, ESP32 catches the   |https://www.instagram.com/reel/Dz2cyUHoeBD/?   |
+|    |                                    |emotion converts into sign language                         |stkn=MWo5dzQ4YmdnemFpOA%3D%3D&wa_status_inline |
+|    |                                    |                                                            |=true                                          |
+|9   |                                   
 
 
 
