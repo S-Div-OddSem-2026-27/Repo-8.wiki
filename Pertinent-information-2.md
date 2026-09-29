@@ -6,7 +6,7 @@ Before finalizing the aim of the project it is important to gather the pertinent
 |1    | Arduino uno,DC motor , Cooling fan |Arduino uno controls the system and displays the temperature|https://www.instagram.com/reel/Dd0Ely9TVtd/?   |
 |    |                                    |                                                            | stkn=bDItM3goxcXg47wa_staus_in-line=true       |
 |2   | Arduino uno,servo motor, ESP32,    | servo motor helps in optional movement & ESP32 provides    |https://www.instagram.com/reel/DdyBubaT6Nj/?   | 
-     |IR sensor, buzzer                   |mobile alert                                                |stkn=M3Fmd2xhNW45ejVY&wa_sta-tus_inline=true   |
+|     |IR sensor, buzzer                   |mobile alert                                                |stkn=M3Fmd2xhNW45ejVY&wa_sta-tus_inline=true   |
 |3   |Servo motors, ESP32,LCD,LED,ultra   |servo motor provides rotatory motion ESP32 controls the sys |https://www.instagram.com/reel/DdtrSEXonHW/?   |
 |    |-sonic sensor, rigid links          |-tem                                                        |stkn=MXZ6NWsyNjJczJmbg==                       |
 |4   |Arduino uno,LCD,breadboard,heart rat|Arduino uno processes the heart rate signal and controls the|https://www.instagram.com/reel/Ddx_L2EoVql/?   |
