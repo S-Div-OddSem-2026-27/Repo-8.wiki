@@ -1,5 +1,5 @@
 Gathering pertinent information
-Before finalizing the aim of the project it is important to gather the pertinent information. Knowing the need statement of the project that is human emotion bot making machines or models relating them with _humatronics and mechatronics___we have to find ideas related to the need statement. Post knowing the need statement we have to look out for ideas on various websites,webpages, videos . Post this wecan come to a collective idea about project.
+Before finalizing the aim of the project it is important to gather the pertinent information. Knowing the need statement of the project that is human emotion bot making machines or models relating them with _**____humatronics and mechatronics_____**__we have to find ideas related to the need statement. Post knowing the need statement we have to look out for ideas on various websites,webpages, videos . Post this wecan come to a collective idea about project.
 
 |Sl.No| Components used                    | Mechanism identified                                      |      Links                                     |
 |-----|------------------------------------|-----------------------------------------------------------|------------------------------------------------|
@@ -22,8 +22,8 @@ Before finalizing the aim of the project it is important to gather the pertinent
 |    |                                    |                                                            |=true                                          |
 |9   |Raspberry Pi 4,SPI TFT display, mic |Raspberry Pi 4 helps in reading emotion,display helps in   |https://youtu.be/8ct6ZP9yXog?si=Md9DfQiQ8wYNwWqw|
 |    |-rophone,speaker,small fan,wires    |displaying emotion from robot                               |                                                |
-|10  |     
-
+|10  |Arduino uno,DC water pump, battery  |Arduino uno acts as main controller, battery powers the pump| https://www.instagram.com/reel/Dd0EjFlz7bq/?|  
+|    |                                    |& arduino, DC motor helps in  pumping sanitizer out         |stkn=MWdqMzA3dnRsM3VxOQ==                     |
 
 
 
