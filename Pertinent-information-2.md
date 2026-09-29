@@ -20,7 +20,9 @@ Before finalizing the aim of the project it is important to gather the pertinent
 |8   |Servo motor,ESP32, jumper wires     |Servo motor helps in optional movement, ESP32 catches the   |https://www.instagram.com/reel/Dz2cyUHoeBD/?   |
 |    |                                    |emotion converts into sign language                         |stkn=MWo5dzQ4YmdnemFpOA%3D%3D&wa_status_inline |
 |    |                                    |                                                            |=true                                          |
-|9   |                                  
+|9   |Raspberry Pi 4,SPI TFT display, mic |Raspberry Pi 4 helps in reading emotion,display helps in   |https://youtu.be/8ct6ZP9yXog?si=Md9DfQiQ8wYNwWqw|
+|    |-rophone,speaker,small fan,wires    |displaying emotion from robot                               |                                                |
+|10  |     
 
 
 
